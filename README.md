@@ -1,10 +1,12 @@
 # Muse Hub · Muse 技能与空间目录
 
 精选的 **Muse Skills、Plugins、Spaces、Playbooks** 双语目录。给人浏览，也给 Muse 直接抓取安装。
+
 A curated bilingual directory of **Muse Skills, Plugins, Spaces and Playbooks** — easy for people to browse, and ready for Muse to crawl and install.
 
-🌐 在线站点 Live site: https://musehub-ai.pages.dev
-🤖 AI 索引 Agent index: https://musehub-ai.pages.dev/llms.txt · https://musehub-ai.pages.dev/registry.json
+- **在线站点 / Live site**：[musehub-ai.pages.dev](https://musehub-ai.pages.dev)
+- **AI 站点说明 / Agent guide**：[llms.txt](https://musehub-ai.pages.dev/llms.txt)
+- **结构化索引 / Registry JSON**：[registry.json](https://musehub-ai.pages.dev/registry.json)
 
 ## 让 Muse 直接爬本站 · One-line prompt for Muse
 
@@ -25,7 +27,9 @@ scripts/sync-docs.mjs                         由 registry.json 重新生成 llm
 _headers                                      静态文件 Content-Type 设置
 ```
 
-Cloudflare Pages 直接部署仓库根目录，无需构建步骤。Cloudflare Pages serves the repository root directly, with no build step.
+Cloudflare Pages 直接部署仓库根目录，无需构建步骤。
+
+Cloudflare Pages serves the repository root directly, with no build step.
 
 ## 更新方式 · Updating
 
@@ -40,7 +44,9 @@ Hosted originals (`space-expense-tracker`, `playbook-first-10-min`, `playbook-sp
 - **docs-only 纯文档安全**：只有 Markdown / 文本。
 - **review-script 含脚本或 Hook（需审查）**：附带脚本、扩展、桌面应用、服务端代码或 Hook，或调用第三方 API，安装前请阅读源码。
 
-收录不代表对第三方内容的安全担保。Listing is not a security guarantee for third-party content.
+收录不代表对第三方内容的安全担保。
+
+Listing is not a security guarantee for third-party content.
 
 ## 目录 · Catalog
 
@@ -92,10 +98,12 @@ Hosted originals (`space-expense-tracker`, `playbook-first-10-min`, `playbook-sp
 
 ## 投稿 · Contributing
 
-欢迎推荐好用的 Muse Skill、插件、空间或玩法： [提交 Issue](https://github.com/calcky/musehub/issues/new?template=submit-entry.yml)。
+欢迎推荐好用的 Muse Skill、插件、空间或玩法：[提交 Issue](https://github.com/calcky/musehub/issues/new?template=submit-entry.yml)。
+
 Suggest a Muse Skill, Plugin, Space or Playbook via the [submission form](https://github.com/calcky/musehub/issues/new?template=submit-entry.yml).
 
 ## 声明 · Disclaimer
 
 Muse Hub 是社区目录，与 Meta 无隶属关系。所有第三方项目版权归原作者所有。
+
 Muse Hub is a community directory and is not affiliated with Meta. Third-party projects belong to their respective authors.
