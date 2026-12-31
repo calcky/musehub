@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muse Hub · Muse 技能、插件、空间与玩法目录</title>
+<meta name="description" content="精选的 Muse Skills、Plugins、Spaces、Playbooks 双语目录，人和 Muse 都能直接读取安装。">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Muse Hub">
+<meta property="og:description" content="Curated, machine-crawlable directory of Muse Skills, Plugins, Spaces and Playbooks.">
+<meta property="og:url" content="https://musehub-ai.pages.dev/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#catalog" data-i18n="skip">跳到目录</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="Muse Hub">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <span>Muse Hub</span>
+    </a>
+    <nav class="top-links" aria-label="Site">
+      <a href="llms.txt">llms.txt</a>
+      <a href="registry.json">registry.json</a>
+      <a href="https://github.com/calcky/musehub" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn-submit" href="https://github.com/calcky/musehub/issues/new?template=submit-entry.yml" target="_blank" rel="noopener" data-i18n="submit">推荐收录</a>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow" data-i18n="eyebrow">精选 · 安全分级 · 给 Muse 直接爬装</p>
+    <h1 data-i18n-html="h1">Muse 的技能、插件、空间与玩法，<br>一个入口找齐。</h1>
+    <p class="sub" data-i18n="sub">人工挑选的 Muse Skills、Plugins、Spaces 和 Playbooks 双语目录。每一条都标明安全等级、来源和安装位置，复制一句指令就能交给 Muse 安装。</p>
+    <dl class="stats" id="stats" aria-live="polite"></dl>
+
+    <div class="crawl">
+      <div class="crawl-head">
+        <h2 data-i18n="crawlTitle">让 Muse 直接爬本站安装</h2>
+        <button class="btn primary" id="copyMaster" type="button" data-i18n="copyMaster">复制给 Muse 的总指令</button>
+      </div>
+      <p class="crawl-desc" data-i18n="crawlDesc">把下面这句发给 Muse，它会读取机器索引，按你的需求挑选条目，并在安装前告诉你安全等级。</p>
+      <pre class="prompt" id="masterPrompt"></pre>
+      <div class="endpoints">
+        <a id="llmsLink" href="llms.txt"><span>llms.txt</span><code>https://musehub-ai.pages.dev/llms.txt</code></a>
+        <a id="regLink" href="registry.json"><span>registry.json</span><code>https://musehub-ai.pages.dev/registry.json</code></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog">
+    <div class="controls">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Category"></div>
+      <div class="filters">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="search" placeholder="搜索名称、简介、标签或触发词">
+        </label>
+        <div class="chips" id="safetyChips" role="group" aria-label="Safety"></div>
+      </div>
+    </div>
+    <p class="count" id="resultCount" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p data-i18n="empty">没有找到匹配的条目，换个关键词试试。</p>
+      <button class="btn" id="resetBtn" type="button" data-i18n="reset">清除筛选</button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p data-i18n="footNote">Muse Hub 是社区目录，与 Meta 无隶属关系。收录不代表对第三方内容的安全担保，安装前请阅读源码。</p>
+    <p class="foot-links"><a href="llms.txt">llms.txt</a> · <a href="registry.json">registry.json</a> · <a href="https://github.com/calcky/musehub" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/calcky/musehub/issues/new?template=submit-entry.yml" target="_blank" rel="noopener" data-i18n="submit">推荐收录</a></p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" id="modal">
+    <button class="close" id="mClose" type="button" aria-label="Close">×</button>
+    <div class="modal-body" id="mBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">此页面的交互需要 JavaScript；机器可读索引请直接访问 <a href="registry.json">registry.json</a> 或 <a href="llms.txt">llms.txt</a>。</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

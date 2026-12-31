@@ -1,0 +1,54 @@
+name: 推荐收录 / Submit an entry
+description: 推荐一个 Muse Skill、插件、空间或玩法 · Suggest a Muse Skill, Plugin, Space or Playbook
+title: "[Submit] "
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 名称 / Title
+      placeholder: e.g. Impeccable
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 / Category
+      options:
+        - Skill
+        - Plugin
+        - Space
+        - Playbook
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 仓库或来源链接 / Repo or source URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: safety
+    attributes:
+      label: 安全等级 / Safety tier
+      options:
+        - docs-only（纯文档 / Markdown only）
+        - review-script（含脚本或 Hook，需审查 / scripts or hooks）
+        - 不确定 / Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 简短介绍 / Short description
+      description: 一两句话说明它做什么 · One or two sentences on what it does
+    validations:
+      required: true
+  - type: input
+    id: triggers
+    attributes:
+      label: 触发词 / Trigger phrases
+      placeholder: 例如：把这个页面打磨一下 / polish this page
+    validations:
+      required: false

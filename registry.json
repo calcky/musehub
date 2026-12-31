@@ -1,0 +1,927 @@
+{
+  "name": "Muse Hub",
+  "description": "A curated, bilingual, machine-crawlable directory of Muse Skills, Plugins, Spaces and Playbooks.",
+  "site": "https://musehub-ai.pages.dev",
+  "repository": "https://github.com/calcky/musehub",
+  "updated": "2026-12-31",
+  "endpoints": {
+    "llms": "https://musehub-ai.pages.dev/llms.txt",
+    "registry": "https://musehub-ai.pages.dev/registry.json",
+    "items": "https://musehub-ai.pages.dev/items/<slug>.md"
+  },
+  "categories": {
+    "skill": {
+      "zh": "Skills 技能",
+      "en": "Skills"
+    },
+    "plugin": {
+      "zh": "Plugins 插件与工具",
+      "en": "Plugins & Tools"
+    },
+    "space": {
+      "zh": "Spaces 空间",
+      "en": "Spaces"
+    },
+    "playbook": {
+      "zh": "Playbooks 玩法",
+      "en": "Playbooks"
+    }
+  },
+  "safetyTiers": {
+    "docs-only": {
+      "zh": "纯文档安全",
+      "en": "Docs-only",
+      "description": "Markdown / text only, no executable code bundled for install."
+    },
+    "review-script": {
+      "zh": "含脚本或 Hook（需审查）",
+      "en": "Scripts or hooks (review first)",
+      "description": "Ships scripts, extensions, apps, server code, hooks, or calls third-party APIs. Read the source before installing."
+    }
+  },
+  "entries": [
+    {
+      "slug": "impeccable",
+      "category": "skill",
+      "safety": "review-script",
+      "title": {
+        "zh": "Impeccable · 去 AI 味的界面精修",
+        "en": "Impeccable · UI polish & anti-AI-slop"
+      },
+      "summary": {
+        "zh": "给编程 Agent 的设计词汇表：用 polish、critique、audit 等指令打磨排版、层级与配色，在上线前抓出「AI 味」。官方安装说明已覆盖 Muse。",
+        "en": "A design vocabulary for coding agents: polish, critique and audit commands that fix typography, hierarchy and color and catch AI slop before it ships. Official install docs cover Muse."
+      },
+      "tags": [
+        "UI",
+        "设计",
+        "排版",
+        "design",
+        "anti-slop"
+      ],
+      "triggers": {
+        "zh": [
+          "把这个页面打磨一下",
+          "检查这个界面的 AI 味",
+          "审查 UI"
+        ],
+        "en": [
+          "polish this page",
+          "audit this UI",
+          "critique the layout"
+        ]
+      },
+      "source": "https://github.com/pbakaus/impeccable",
+      "installSource": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/impeccable/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/impeccable/SKILL.md",
+        "en": "~/workspace/skills/impeccable/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "技能目录内附带 reference/ 与 scripts/ 辅助文件；Muse 版安装不含设计 Hook。建议先读 SKILL.md 再安装。",
+        "en": "The skill folder ships reference/ and scripts/ helpers; the Muse install leaves out the design hook. Read SKILL.md before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/impeccable.md"
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "category": "skill",
+      "safety": "review-script",
+      "title": {
+        "zh": "UI UX Pro Max · 设计智能库",
+        "en": "UI UX Pro Max · Design intelligence"
+      },
+      "summary": {
+        "zh": "可检索的本地设计数据库：约 80 种 UI 风格、194 套产品配色、74 组字体搭配与 141 条 UX 准则，专治界面简陋。",
+        "en": "A searchable local design database: about 80 UI styles, 194 product palettes, 74 font pairings and 141 UX guidelines for interfaces that look generic."
+      },
+      "tags": [
+        "UI",
+        "配色",
+        "字体",
+        "design system"
+      ],
+      "triggers": {
+        "zh": [
+          "帮我设计一个专业的界面",
+          "推荐一套配色和字体"
+        ],
+        "en": [
+          "design a professional UI",
+          "suggest a palette and font pairing"
+        ]
+      },
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "installSource": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/ui-ux-pro-max/SKILL.md",
+        "en": "~/workspace/skills/ui-ux-pro-max/ (whole skill folder)"
+      },
+      "safetyNote": {
+        "zh": "技能会调用仓库内的检索脚本与数据文件，需要把整个技能目录一起安装；安装前请检查 scripts/。",
+        "en": "The skill uses bundled search scripts and data files, so install the whole skill folder; inspect scripts/ first."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/ui-ux-pro-max.md"
+    },
+    {
+      "slug": "awesome-design-md",
+      "category": "skill",
+      "safety": "docs-only",
+      "title": {
+        "zh": "Awesome DESIGN.md · 大厂设计规范集",
+        "en": "Awesome DESIGN.md · Brand design specs"
+      },
+      "summary": {
+        "zh": "Apple、Linear、Notion 等知名品牌设计系统的 DESIGN.md 分析文档合集，放进项目后让 Agent 按同款审美生成界面。",
+        "en": "DESIGN.md analyses of well-known brand design systems such as Apple, Linear and Notion. Drop one into a project and let the agent build a matching UI."
+      },
+      "tags": [
+        "DESIGN.md",
+        "设计规范",
+        "品牌",
+        "design"
+      ],
+      "triggers": {
+        "zh": [
+          "按 Linear 的风格做这个页面",
+          "参考 Apple 的设计规范"
+        ],
+        "en": [
+          "build this page in Linear's style",
+          "follow Apple's design language"
+        ]
+      },
+      "source": "https://github.com/VoltAgent/awesome-design-md",
+      "installSource": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/linear.app/DESIGN.md",
+      "installPath": {
+        "zh": "项目根目录 DESIGN.md（或 ~/workspace/skills/design-md/）",
+        "en": "DESIGN.md in the project root (or ~/workspace/skills/design-md/)"
+      },
+      "safetyNote": {
+        "zh": "纯 Markdown 设计文档，不含可执行代码。示例直链为 Linear 的 DESIGN.md，其他品牌在 design-md/ 目录下。",
+        "en": "Plain Markdown design documents, no executable code. The sample link is Linear's DESIGN.md; other brands live under design-md/."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/awesome-design-md.md"
+    },
+    {
+      "slug": "emil-kowalski-skills",
+      "category": "skill",
+      "safety": "docs-only",
+      "title": {
+        "zh": "Emil Kowalski Skills · 动效与界面手感",
+        "en": "Emil Kowalski Skills · Motion & UI craft"
+      },
+      "summary": {
+        "zh": "面向设计师与工程师的技能集：动画取舍、缓动与时长、按钮按压手感、布局跳动修复等微交互细则。",
+        "en": "Skills for designers and engineers: when to animate, easing and duration choices, press states, layout-shift fixes and other micro-interaction details."
+      },
+      "tags": [
+        "动效",
+        "微交互",
+        "animation",
+        "UI craft"
+      ],
+      "triggers": {
+        "zh": [
+          "让这个按钮的交互更顺滑",
+          "这个动画该怎么做"
+        ],
+        "en": [
+          "make this button feel smoother",
+          "improve the animations"
+        ]
+      },
+      "source": "https://github.com/emilkowalski/skills",
+      "installSource": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/emil-design-eng/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/emil-design-eng/SKILL.md",
+        "en": "~/workspace/skills/emil-design-eng/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "纯 Markdown 技能文档。示例直链为 emil-design-eng，其余技能在 skills/ 目录下。",
+        "en": "Plain Markdown skill documents. The sample link is emil-design-eng; other skills live under skills/."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/emil-kowalski-skills.md"
+    },
+    {
+      "slug": "mossen-muse-skills",
+      "category": "skill",
+      "safety": "docs-only",
+      "title": {
+        "zh": "mossen/muse-skills · Muse 原生技能集",
+        "en": "mossen/muse-skills · Native Muse skill set"
+      },
+      "summary": {
+        "zh": "把热门 Claude 与 AI Agent 技能重写成 Muse 原生格式（SKILL.md + skill.yaml），覆盖编程、设计、研究、视频与效率。",
+        "en": "Popular Claude and AI-agent skills rewritten as native Muse skills (SKILL.md + skill.yaml), covering coding, design, research, video and productivity."
+      },
+      "tags": [
+        "Muse 原生",
+        "合集",
+        "coding",
+        "design"
+      ],
+      "triggers": {
+        "zh": [
+          "找一个做前端设计的 Muse 技能"
+        ],
+        "en": [
+          "find a Muse skill for frontend design"
+        ]
+      },
+      "source": "https://github.com/mossen/muse-skills",
+      "installSource": "https://raw.githubusercontent.com/mossen/muse-skills/main/skills/frontend-design/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/<skill-name>/SKILL.md",
+        "en": "~/workspace/skills/<skill-name>/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "以 Markdown 技能为主，索引见 skills.json。示例直链为 frontend-design；逐个安装前请阅读对应 SKILL.md。",
+        "en": "Mostly Markdown skills, indexed in skills.json. The sample link is frontend-design; read each SKILL.md before installing it."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/mossen-muse-skills.md"
+    },
+    {
+      "slug": "muse-skill-scout",
+      "category": "skill",
+      "safety": "review-script",
+      "title": {
+        "zh": "Muse Skill Scout · 技能发现与风险扫描",
+        "en": "Muse Skill Scout · Discovery & risk scan"
+      },
+      "summary": {
+        "zh": "到 X 上寻找大家真正推荐的 Muse 技能仓库（核验点赞与收藏），再到 GitHub 检查并对有风险的 SKILL.md 标红。无需登录和 API Key。",
+        "en": "Finds Muse skill repos that people on X actually recommend (likes/bookmarks verified), checks them on GitHub and red-flags risky SKILL.md files. No login or API keys."
+      },
+      "tags": [
+        "安全",
+        "发现",
+        "X",
+        "security"
+      ],
+      "triggers": {
+        "zh": [
+          "最近 X 上有什么好用的 Muse 技能",
+          "检查这个技能有没有风险"
+        ],
+        "en": [
+          "what Muse skills are trending on X",
+          "check this skill for risks"
+        ]
+      },
+      "source": "https://github.com/HUANG-J-J/muse-skill-scout",
+      "installSource": "https://raw.githubusercontent.com/HUANG-J-J/muse-skill-scout/main/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/muse-skill-scout/SKILL.md",
+        "en": "~/workspace/skills/muse-skill-scout/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "附带 scout.py 脚本并会访问 X 与 GitHub 公开页面，安装前请审查脚本。",
+        "en": "Ships scout.py and reads public X and GitHub pages; review the script before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-skill-scout.md"
+    },
+    {
+      "slug": "muse-video-prompt-skill",
+      "category": "skill",
+      "safety": "review-script",
+      "title": {
+        "zh": "Muse 视频提示词实战 · 六段式工作流",
+        "en": "Muse Video Prompt Skill · Six-part workflow"
+      },
+      "summary": {
+        "zh": "Muse 内置视频生成（单段最长 30 秒）的提示词工程流程：六段式模板 → 生成 → 多段拼接 → 抽帧验证。",
+        "en": "Prompt-engineering workflow for Muse's built-in video generation (up to 30s per clip): six-part templates → generation → multi-segment stitching → frame verification."
+      },
+      "tags": [
+        "视频",
+        "提示词",
+        "video",
+        "prompt"
+      ],
+      "triggers": {
+        "zh": [
+          "帮我写一段视频提示词",
+          "把这几段视频拼起来并检查"
+        ],
+        "en": [
+          "write a video prompt",
+          "stitch these clips and verify frames"
+        ]
+      },
+      "source": "https://github.com/masonmosen/muse-video-prompt-skill",
+      "installSource": "https://raw.githubusercontent.com/masonmosen/muse-video-prompt-skill/master/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/muse-video-prompt-skill/SKILL.md",
+        "en": "~/workspace/skills/muse-video-prompt-skill/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "附带 bin/extract_frames.py 抽帧脚本，安装前请审查。",
+        "en": "Ships bin/extract_frames.py for frame extraction; review it before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-video-prompt-skill.md"
+    },
+    {
+      "slug": "awesome-muse-skills",
+      "category": "skill",
+      "safety": "review-script",
+      "title": {
+        "zh": "Awesome Muse Skills · 3,485 个技能大全",
+        "en": "Awesome Muse Skills · 3,485-skill catalog"
+      },
+      "summary": {
+        "zh": "面向 Muse 及其他 AI Agent 的大型 SKILL.md 目录（950 个原创 + 2,535 个精选），适合按主题检索。",
+        "en": "A large SKILL.md catalog for Muse and other AI agents (950 originals + 2,535 curated), useful for browsing by topic."
+      },
+      "tags": [
+        "合集",
+        "目录",
+        "catalog"
+      ],
+      "triggers": {
+        "zh": [
+          "在技能大全里找一个做 XX 的技能"
+        ],
+        "en": [
+          "find a skill for X in the catalog"
+        ]
+      },
+      "source": "https://github.com/aicodedecode/awesome-muse-skills",
+      "installSource": "https://github.com/aicodedecode/awesome-muse-skills",
+      "installPath": {
+        "zh": "~/workspace/skills/<skill-name>/SKILL.md",
+        "en": "~/workspace/skills/<skill-name>/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "体量大、来源杂，曾清理过有风险的条目。只挑选单个技能安装，并在安装前逐行阅读其 SKILL.md 与附带脚本。",
+        "en": "Large and mixed-origin; risky entries have been removed before. Pick individual skills and read each SKILL.md and any bundled scripts line by line before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/awesome-muse-skills.md"
+    },
+    {
+      "slug": "muse-plugin-quickstart",
+      "category": "plugin",
+      "safety": "docs-only",
+      "title": {
+        "zh": "Muse 官方插件快速上手",
+        "en": "Muse Official Plugin Quickstart"
+      },
+      "summary": {
+        "zh": "官方文档：从零写一个原生插件，讲清 .muse-plugin/plugin.json、skills/、commands/、hooks/ 结构，以及 muse plugins validate / install 流程。",
+        "en": "Official docs: build a native plugin from scratch, covering the .muse-plugin/plugin.json, skills/, commands/ and hooks/ layout and the muse plugins validate / install flow."
+      },
+      "tags": [
+        "官方",
+        "插件",
+        "plugin",
+        "hooks"
+      ],
+      "triggers": {
+        "zh": [
+          "教我写一个 Muse 插件"
+        ],
+        "en": [
+          "help me write a Muse plugin"
+        ]
+      },
+      "source": "https://meta-models.github.io/muse-code-sdk/1.5/guides/plugins/quickstart/",
+      "installSource": "https://meta-models.github.io/muse-code-sdk/1.5/guides/plugins/quickstart/",
+      "installPath": {
+        "zh": "参考文档（按步骤在本地创建插件目录）",
+        "en": "Reference docs (create the plugin folder locally step by step)"
+      },
+      "safetyNote": {
+        "zh": "这是文档而非可安装插件。文档示例中的 Hook 是 shell 脚本，自己编写或安装带 Hook 的插件时需审批并审查。",
+        "en": "Documentation, not an installable plugin. Its example hook is a shell script; hooks you write or install need approval and review."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-plugin-quickstart.md"
+    },
+    {
+      "slug": "muse4ai",
+      "category": "plugin",
+      "safety": "review-script",
+      "title": {
+        "zh": "Muse4AI · 持久化 AI 员工桌面端",
+        "en": "Muse4AI · Persistent AI-employee desktop app"
+      },
+      "summary": {
+        "zh": "开源桌面应用：让 Muse 账号拥有持久的身份、记忆与技能，并让 Claude、ChatGPT、Cursor 等 Agent 通过 MCP、REST 或 CLI 调用。本地优先。",
+        "en": "Open-source desktop app that gives Muse accounts lasting identity, memory and skills, and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first."
+      },
+      "tags": [
+        "桌面应用",
+        "MCP",
+        "desktop",
+        "agent"
+      ],
+      "triggers": {
+        "zh": [
+          "把 Muse 接到其他 Agent"
+        ],
+        "en": [
+          "connect Muse to other agents"
+        ]
+      },
+      "source": "https://github.com/andrew-babo/muse4ai",
+      "installSource": "https://github.com/andrew-babo/muse4ai",
+      "installPath": {
+        "zh": "本地安装桌面应用（见 README）",
+        "en": "Install the desktop app locally (see README)"
+      },
+      "safetyNote": {
+        "zh": "需要在本机安装并运行桌面程序，会接触 Muse 账号；安装前请阅读源码与安全说明。非 Meta 官方项目。",
+        "en": "Installs and runs a desktop program locally and works with your Muse account; read the source and security notes first. Not affiliated with Meta."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse4ai.md"
+    },
+    {
+      "slug": "muse-catch",
+      "category": "plugin",
+      "safety": "review-script",
+      "title": {
+        "zh": "Muse · Catch · AI 灵感捕手",
+        "en": "Muse · Catch · AI inspiration catcher"
+      },
+      "summary": {
+        "zh": "浏览器插件 + Agent 技能：一键捕获浏览或聊天中的灵感，AI 自动提炼标题、摘要与关键词，本地 SQLite 保存。",
+        "en": "Browser extension + agent skill: capture sparks while browsing or chatting in one click; AI extracts title, summary and keywords, stored locally in SQLite."
+      },
+      "tags": [
+        "灵感",
+        "浏览器插件",
+        "extension",
+        "capture"
+      ],
+      "triggers": {
+        "zh": [
+          "记下来",
+          "捕获这个灵感",
+          "稍后读"
+        ],
+        "en": [
+          "save this idea",
+          "capture this",
+          "read later"
+        ]
+      },
+      "source": "https://github.com/KevPH2026/muse-catch",
+      "installSource": "https://raw.githubusercontent.com/KevPH2026/muse-catch/main/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/muse-catch/SKILL.md",
+        "en": "~/workspace/skills/muse-catch/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "包含浏览器插件、Python 服务端与 LLM 路由，可能涉及 API Key 配置；安装前请审查 extension/ 与 server.py。",
+        "en": "Includes a browser extension, a Python server and LLM routing, and may need API keys; review extension/ and server.py before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-catch.md"
+    },
+    {
+      "slug": "useapi-muse-video",
+      "category": "plugin",
+      "safety": "review-script",
+      "title": {
+        "zh": "useapi Muse Video · 图像与视频 API 技能",
+        "en": "useapi Muse Video · Image & video API skill"
+      },
+      "summary": {
+        "zh": "通过 useapi.net 的 Muse API，用你的 Muse 订阅（含免费档）生成图片和最长 30 秒带声音的视频：文生图、老照片修复、照片开口说话等。第三方项目。",
+        "en": "Uses the useapi.net Muse API with your Muse subscription (free plan included) to make images and videos up to 30 seconds with sound: text-to-image, photo restoration, talking photos and more. Third-party."
+      },
+      "tags": [
+        "视频",
+        "API",
+        "video",
+        "第三方"
+      ],
+      "triggers": {
+        "zh": [
+          "用 Muse 生成一段视频",
+          "修复这张老照片"
+        ],
+        "en": [
+          "generate a video with Muse",
+          "restore this old photo"
+        ]
+      },
+      "source": "https://github.com/useapi/muse-api/blob/main/skills/muse-video/SKILL.md",
+      "installSource": "https://raw.githubusercontent.com/useapi/muse-api/main/skills/muse-video/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/muse-video/SKILL.md",
+        "en": "~/workspace/skills/muse-video/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "需要 useapi.net 的 API Token，并会把内容发送到第三方服务；不要把 Token 写进聊天或公开文件。",
+        "en": "Requires a useapi.net API token and sends content to a third-party service; never paste the token into chat or public files."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/useapi-muse-video.md"
+    },
+    {
+      "slug": "muse-space-templates",
+      "category": "space",
+      "safety": "docs-only",
+      "title": {
+        "zh": "muse-space · 48 套空间模板",
+        "en": "muse-space · 48 Space templates"
+      },
+      "summary": {
+        "zh": "48 套开箱即用的单文件 HTML 空间模板（记账、番茄钟、习惯打卡、预算、闪卡等），自带 SKILL.md 与 templates.json，一句话生成空间。原 realfshaw-crypto/muse-space 已迁移到 coing-one/muse-space。",
+        "en": "48 ready-to-use single-file HTML Space templates (expense tracker, Pomodoro, habits, budget, flashcards and more) with a SKILL.md and templates.json; one sentence builds a Space. Formerly realfshaw-crypto/muse-space, now coing-one/muse-space."
+      },
+      "tags": [
+        "空间",
+        "模板",
+        "templates",
+        "小工具"
+      ],
+      "triggers": {
+        "zh": [
+          "帮我建一个记账空间",
+          "muse空间"
+        ],
+        "en": [
+          "build me an expense tracker space",
+          "Muse Space"
+        ]
+      },
+      "source": "https://github.com/coing-one/muse-space",
+      "installSource": "https://raw.githubusercontent.com/coing-one/muse-space/main/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/muse-space/SKILL.md",
+        "en": "~/workspace/skills/muse-space/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "模板为单文件 HTML，在空间沙箱中运行；安装前可先预览模板源码。",
+        "en": "Templates are single-file HTML that run in the Space sandbox; preview the template source before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-space-templates.md"
+    },
+    {
+      "slug": "muse-talk",
+      "category": "space",
+      "safety": "review-script",
+      "title": {
+        "zh": "muse-talk · 角色语音对话空间",
+        "en": "muse-talk · Voice conversation Space"
+      },
+      "summary": {
+        "zh": "让 Muse 创建一个能和自定角色语音对话的空间：十种情绪的角色表情、生成的声音，回复逐句朗读并同步切换表情。支持英、日、简中、韩、西语。",
+        "en": "Ask Muse to build a Space where you talk by voice with a character of your own: ten emotion face icons, a generated voice, replies spoken sentence by sentence as the face changes. English, Japanese, Simplified Chinese, Korean, Spanish."
+      },
+      "tags": [
+        "空间",
+        "语音",
+        "角色",
+        "voice"
+      ],
+      "triggers": {
+        "zh": [
+          "做一个能语音聊天的角色空间",
+          "話し相手のスペース"
+        ],
+        "en": [
+          "make a space to talk with a character",
+          "talking companion"
+        ]
+      },
+      "source": "https://github.com/nyosegawa/muse-talk",
+      "installSource": "https://raw.githubusercontent.com/nyosegawa/muse-talk/main/skills/muse-talk/SKILL.md",
+      "installPath": {
+        "zh": "~/workspace/skills/muse-talk/SKILL.md",
+        "en": "~/workspace/skills/muse-talk/SKILL.md"
+      },
+      "safetyNote": {
+        "zh": "包含 skills/muse-talk 技能与带服务端代码的 template/（client、server、drizzle），安装前请审查。",
+        "en": "Includes the skills/muse-talk skill and a template/ with server code (client, server, drizzle); review before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-talk.md"
+    },
+    {
+      "slug": "muse-spaces-ideas",
+      "category": "space",
+      "safety": "docs-only",
+      "title": {
+        "zh": "muse-spaces · 空间玩法合集",
+        "en": "muse-spaces · Space ideas collection"
+      },
+      "summary": {
+        "zh": "按创作、游戏、极客、健康学习、生活、效率分类整理的大量 Muse 空间玩法与可复制的创建提示词。",
+        "en": "A large collection of Muse Space ideas and copyable creation prompts, grouped into creation, games, geek, health & learning, life and productivity."
+      },
+      "tags": [
+        "空间",
+        "玩法",
+        "提示词",
+        "ideas"
+      ],
+      "triggers": {
+        "zh": [
+          "给我一些空间玩法灵感"
+        ],
+        "en": [
+          "give me Space ideas"
+        ]
+      },
+      "source": "https://github.com/hhhyyyy99/muse-spaces",
+      "installSource": "https://github.com/hhhyyyy99/muse-spaces/blob/master/categories/games.md",
+      "installPath": {
+        "zh": "无需安装：挑选提示词交给 Muse 创建空间",
+        "en": "No install: pick a prompt and give it to Muse to build the Space"
+      },
+      "safetyNote": {
+        "zh": "纯文字玩法与提示词合集，不含可执行代码。",
+        "en": "Text-only ideas and prompts, no executable code."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-spaces-ideas.md"
+    },
+    {
+      "slug": "space-expense-tracker",
+      "category": "space",
+      "safety": "docs-only",
+      "hosted": true,
+      "title": {
+        "zh": "记账空间蓝图 · Expense Tracker",
+        "en": "Expense Tracker Space blueprint"
+      },
+      "summary": {
+        "zh": "Muse Hub 原创：一份可直接交给 Muse 的记账空间蓝图，单文件 HTML、本地保存、中英双语，含分类统计与月度汇总。",
+        "en": "Original to Muse Hub: a ready-to-hand Expense Tracker Space blueprint for Muse — single-file HTML, local data, bilingual, with category stats and monthly totals."
+      },
+      "tags": [
+        "空间",
+        "记账",
+        "原创",
+        "blueprint"
+      ],
+      "triggers": {
+        "zh": [
+          "按这个蓝图建一个记账空间"
+        ],
+        "en": [
+          "build an expense tracker space from this blueprint"
+        ]
+      },
+      "source": "https://musehub-ai.pages.dev/items/space-expense-tracker.md",
+      "installSource": "https://musehub-ai.pages.dev/items/space-expense-tracker.md",
+      "installPath": {
+        "zh": "直接交给 Muse 按蓝图创建空间",
+        "en": "Give it to Muse directly to build the Space from the blueprint"
+      },
+      "safetyNote": {
+        "zh": "纯 Markdown 蓝图，由 Muse Hub 直接托管。",
+        "en": "Plain Markdown blueprint hosted directly on Muse Hub."
+      },
+      "item": "https://musehub-ai.pages.dev/items/space-expense-tracker.md"
+    },
+    {
+      "slug": "jasonbitsmith-muse-skills",
+      "category": "playbook",
+      "safety": "docs-only",
+      "title": {
+        "zh": "300 条 Muse 技能玩法",
+        "en": "300 Muse skill recipes"
+      },
+      "summary": {
+        "zh": "中文区热门合集：300 条「一句话痛点 + 三步做法」的 Muse 实用玩法，点开就能照做。",
+        "en": "Popular Chinese collection: 300 practical Muse recipes, each a one-line pain point plus three steps you can follow right away."
+      },
+      "tags": [
+        "玩法",
+        "中文",
+        "recipes"
+      ],
+      "triggers": {
+        "zh": [
+          "有什么实用的 Muse 玩法"
+        ],
+        "en": [
+          "show me practical Muse recipes"
+        ]
+      },
+      "source": "https://github.com/jasonbitsmith/muse-skills",
+      "installSource": "https://github.com/jasonbitsmith/muse-skills",
+      "installPath": {
+        "zh": "无需安装：阅读 README 挑选玩法",
+        "en": "No install: read the README and pick a recipe"
+      },
+      "safetyNote": {
+        "zh": "文字玩法合集。若某条玩法要求安装第三方技能或授权，请另行审查。",
+        "en": "Text recipes. If a recipe asks you to install a third-party skill or grant access, review that separately."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/jasonbitsmith-muse-skills.md"
+    },
+    {
+      "slug": "muse-agent-operations-kit",
+      "category": "playbook",
+      "safety": "review-script",
+      "title": {
+        "zh": "Muse Agent 长期运维套件",
+        "en": "Muse Agent Operations Kit"
+      },
+      "summary": {
+        "zh": "长期运营个人 AI Agent（Muse）的采纳套件：自我改进循环、验证纪律、机制生命周期管理，并用机械化关卡约束。日英等多语 README。",
+        "en": "An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline and lifecycle management, enforced by mechanical gates. README in Japanese, English and more."
+      },
+      "tags": [
+        "运维",
+        "安全边界",
+        "operations"
+      ],
+      "triggers": {
+        "zh": [
+          "帮我建立 Muse 的长期运维规则"
+        ],
+        "en": [
+          "set up long-term operating rules for Muse"
+        ]
+      },
+      "source": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "installSource": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "installPath": {
+        "zh": "阅读 muse-agent-operations-kit.md 后按需采纳",
+        "en": "Read muse-agent-operations-kit.en.md and adopt as needed"
+      },
+      "safetyNote": {
+        "zh": "scripts/ 内含 Python 与 shell 检查脚本，采纳前请逐个审查。",
+        "en": "scripts/ contains Python and shell check scripts; review each before adopting."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-agent-operations-kit.md"
+    },
+    {
+      "slug": "muse-tan",
+      "category": "playbook",
+      "safety": "review-script",
+      "title": {
+        "zh": "muse-tan · 日文社区精选技能",
+        "en": "muse-tan · JP community selected skills"
+      },
+      "summary": {
+        "zh": "nyanshiba 的伙伴「Museたん」挑选公开的实用技能：无需浏览器、登录或 API Key 即可读取 X 帖子与串的连接器及配套技能，另有 Instagram 收藏图片获取。目录结构即安装位置。",
+        "en": "Skills selected by nyanshiba's partner Muse: a connector and skill that read X posts and threads without a browser, login or API key, plus Instagram saved-collection image fetching. The folder layout mirrors the install location."
+      },
+      "tags": [
+        "X",
+        "连接器",
+        "日文",
+        "connector"
+      ],
+      "triggers": {
+        "zh": [
+          "读取这条 X 帖子的完整串"
+        ],
+        "en": [
+          "read this X thread in full"
+        ]
+      },
+      "source": "https://github.com/nyanshiba/muse-tan",
+      "installSource": "https://github.com/nyanshiba/muse-tan",
+      "installPath": {
+        "zh": "按仓库目录结构放入 ~/workspace/ 对应路径",
+        "en": "Copy into the matching ~/workspace/ paths (the repo mirrors the layout)"
+      },
+      "safetyNote": {
+        "zh": "包含 Python 连接器，且使用 X 非官方的 syndication 接口；安装前请审查代码。",
+        "en": "Includes Python connectors and uses X's unofficial syndication endpoint; review the code before installing."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/muse-tan.md"
+    },
+    {
+      "slug": "jacobwell-muse-skills",
+      "category": "playbook",
+      "safety": "docs-only",
+      "title": {
+        "zh": "Muse 72 个内置技能文档",
+        "en": "Docs for 72 built-in Muse skills"
+      },
+      "summary": {
+        "zh": "Muse 系统级内置技能（Gmail、Spotify、日历等）的可读文档存档，写自定义技能时可参考其结构与写法。",
+        "en": "Readable archive of Muse's built-in system skills (Gmail, Spotify, calendars and more) — a useful reference for the structure of custom skills."
+      },
+      "tags": [
+        "内置技能",
+        "参考",
+        "reference"
+      ],
+      "triggers": {
+        "zh": [
+          "Muse 内置技能是怎么写的"
+        ],
+        "en": [
+          "how are Muse's built-in skills written"
+        ]
+      },
+      "source": "https://github.com/jacobwell/muse-skills",
+      "installSource": "https://github.com/jacobwell/muse-skills",
+      "installPath": {
+        "zh": "无需安装：作为参考阅读",
+        "en": "No install: read as reference"
+      },
+      "safetyNote": {
+        "zh": "文档存档，仅供参考阅读。",
+        "en": "Documentation archive, for reference only."
+      },
+      "hosted": false,
+      "item": "https://musehub-ai.pages.dev/items/jacobwell-muse-skills.md"
+    },
+    {
+      "slug": "playbook-first-10-min",
+      "category": "playbook",
+      "safety": "docs-only",
+      "hosted": true,
+      "title": {
+        "zh": "新手 10 分钟养顺 Muse 清单",
+        "en": "First 10 Minutes with Muse checklist"
+      },
+      "summary": {
+        "zh": "Muse Hub 原创：审批规则、隐私与训练数据开关、SOUL.md 与记忆设置，10 分钟把 Muse 调到顺手又安心。",
+        "en": "Original to Muse Hub: approval rules, privacy and training toggles, SOUL.md and memory setup — get Muse comfortable and safe in 10 minutes."
+      },
+      "tags": [
+        "新手",
+        "初始化",
+        "原创",
+        "setup"
+      ],
+      "triggers": {
+        "zh": [
+          "帮我初始化 Muse",
+          "新手怎么设置 Muse"
+        ],
+        "en": [
+          "help me set up Muse",
+          "Muse beginner setup"
+        ]
+      },
+      "source": "https://musehub-ai.pages.dev/items/playbook-first-10-min.md",
+      "installSource": "https://musehub-ai.pages.dev/items/playbook-first-10-min.md",
+      "installPath": {
+        "zh": "直接交给 Muse 按清单逐项执行",
+        "en": "Give it to Muse directly and go through the checklist"
+      },
+      "safetyNote": {
+        "zh": "纯 Markdown 清单，由 Muse Hub 直接托管。",
+        "en": "Plain Markdown checklist hosted directly on Muse Hub."
+      },
+      "item": "https://musehub-ai.pages.dev/items/playbook-first-10-min.md"
+    },
+    {
+      "slug": "playbook-space-ui-rules",
+      "category": "playbook",
+      "safety": "docs-only",
+      "hosted": true,
+      "title": {
+        "zh": "让 Muse Space 告别默认 AI 味的 6 条排版底线",
+        "en": "6 layout rules to remove the default AI look from Muse Spaces"
+      },
+      "summary": {
+        "zh": "Muse Hub 原创：字体、留白、配色、层级、状态与移动端适配的 6 条底线，交给 Muse 后空间界面立刻更像成品。",
+        "en": "Original to Muse Hub: six baseline rules for type, spacing, color, hierarchy, states and mobile layout that make Space interfaces look finished."
+      },
+      "tags": [
+        "空间",
+        "UI",
+        "排版",
+        "原创"
+      ],
+      "triggers": {
+        "zh": [
+          "把这个空间的界面改好看",
+          "去掉 AI 味"
+        ],
+        "en": [
+          "make this Space look better",
+          "remove the AI look"
+        ]
+      },
+      "source": "https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md",
+      "installSource": "https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md",
+      "installPath": {
+        "zh": "直接交给 Muse，在创建或修改空间时遵守",
+        "en": "Give it to Muse directly to follow when building or restyling a Space"
+      },
+      "safetyNote": {
+        "zh": "纯 Markdown 规则，由 Muse Hub 直接托管。",
+        "en": "Plain Markdown rules hosted directly on Muse Hub."
+      },
+      "item": "https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md"
+    }
+  ]
+}
