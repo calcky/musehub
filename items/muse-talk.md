@@ -34,4 +34,4 @@ Includes the skills/muse-talk skill and a template/ with server code (client, se
 
 Read the template or blueprint (SKILL.md, templates.json or /items/<slug>.md), pick the template that fits the user, and build the Space.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-talk
+Catalog entry: https://musehub-ai.pages.dev/#muse-talk

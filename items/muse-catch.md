@@ -34,4 +34,4 @@ Includes a browser extension, a Python server and LLM routing, and may need API 
 
 A plugin folder contains .muse-plugin/plugin.json and may include skills/, commands/ and hooks/. Run muse plugins validate <dir>, then muse plugins install <dir>; plugins with hooks need user approval. Desktop apps or browser extensions follow their own README.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-catch
+Catalog entry: https://musehub-ai.pages.dev/#muse-catch

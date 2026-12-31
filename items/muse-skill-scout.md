@@ -34,4 +34,4 @@ Ships scout.py and reads public X and GitHub pages; review the script before ins
 
 Read the SKILL.md at installSource (plus any skill.yaml, references or scripts beside it); once reviewed, save it to ~/workspace/skills/<name>/SKILL.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-skill-scout
+Catalog entry: https://musehub-ai.pages.dev/#muse-skill-scout

@@ -1,13 +1,13 @@
 {
   "name": "Muse Hub",
   "description": "A curated, bilingual, machine-crawlable directory of Muse Skills, Plugins, Spaces and Playbooks.",
-  "site": "https://muse-hub-dir.pages.dev",
+  "site": "https://musehub-ai.pages.dev",
   "repository": "https://github.com/calcky/musehub",
   "updated": "2026-12-31",
   "endpoints": {
-    "llms": "https://muse-hub-dir.pages.dev/llms.txt",
-    "registry": "https://muse-hub-dir.pages.dev/registry.json",
-    "items": "https://muse-hub-dir.pages.dev/items/<slug>.md"
+    "llms": "https://musehub-ai.pages.dev/llms.txt",
+    "registry": "https://musehub-ai.pages.dev/registry.json",
+    "items": "https://musehub-ai.pages.dev/items/<slug>.md"
   },
   "categories": {
     "skill": {
@@ -82,7 +82,7 @@
         "en": "The skill folder ships reference/ and scripts/ helpers; the Muse install leaves out the design hook. Read SKILL.md before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/impeccable.md"
+      "item": "https://musehub-ai.pages.dev/items/impeccable.md"
     },
     {
       "slug": "ui-ux-pro-max",
@@ -123,7 +123,7 @@
         "en": "The skill uses bundled search scripts and data files, so install the whole skill folder; inspect scripts/ first."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/ui-ux-pro-max.md"
+      "item": "https://musehub-ai.pages.dev/items/ui-ux-pro-max.md"
     },
     {
       "slug": "awesome-design-md",
@@ -164,7 +164,7 @@
         "en": "Plain Markdown design documents, no executable code. The sample link is Linear's DESIGN.md; other brands live under design-md/."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/awesome-design-md.md"
+      "item": "https://musehub-ai.pages.dev/items/awesome-design-md.md"
     },
     {
       "slug": "emil-kowalski-skills",
@@ -205,7 +205,7 @@
         "en": "Plain Markdown skill documents. The sample link is emil-design-eng; other skills live under skills/."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/emil-kowalski-skills.md"
+      "item": "https://musehub-ai.pages.dev/items/emil-kowalski-skills.md"
     },
     {
       "slug": "mossen-muse-skills",
@@ -244,7 +244,7 @@
         "en": "Mostly Markdown skills, indexed in skills.json. The sample link is frontend-design; read each SKILL.md before installing it."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/mossen-muse-skills.md"
+      "item": "https://musehub-ai.pages.dev/items/mossen-muse-skills.md"
     },
     {
       "slug": "muse-skill-scout",
@@ -285,7 +285,7 @@
         "en": "Ships scout.py and reads public X and GitHub pages; review the script before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-skill-scout.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-skill-scout.md"
     },
     {
       "slug": "muse-video-prompt-skill",
@@ -326,7 +326,7 @@
         "en": "Ships bin/extract_frames.py for frame extraction; review it before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-video-prompt-skill.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-video-prompt-skill.md"
     },
     {
       "slug": "awesome-muse-skills",
@@ -364,7 +364,7 @@
         "en": "Large and mixed-origin; risky entries have been removed before. Pick individual skills and read each SKILL.md and any bundled scripts line by line before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/awesome-muse-skills.md"
+      "item": "https://musehub-ai.pages.dev/items/awesome-muse-skills.md"
     },
     {
       "slug": "muse-plugin-quickstart",
@@ -403,7 +403,7 @@
         "en": "Documentation, not an installable plugin. Its example hook is a shell script; hooks you write or install need approval and review."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-plugin-quickstart.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-plugin-quickstart.md"
     },
     {
       "slug": "muse4ai",
@@ -442,7 +442,7 @@
         "en": "Installs and runs a desktop program locally and works with your Muse account; read the source and security notes first. Not affiliated with Meta."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse4ai.md"
+      "item": "https://musehub-ai.pages.dev/items/muse4ai.md"
     },
     {
       "slug": "muse-catch",
@@ -485,7 +485,7 @@
         "en": "Includes a browser extension, a Python server and LLM routing, and may need API keys; review extension/ and server.py before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-catch.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-catch.md"
     },
     {
       "slug": "useapi-muse-video",
@@ -526,7 +526,7 @@
         "en": "Requires a useapi.net API token and sends content to a third-party service; never paste the token into chat or public files."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/useapi-muse-video.md"
+      "item": "https://musehub-ai.pages.dev/items/useapi-muse-video.md"
     },
     {
       "slug": "muse-space-templates",
@@ -567,7 +567,7 @@
         "en": "Templates are single-file HTML that run in the Space sandbox; preview the template source before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-space-templates.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-space-templates.md"
     },
     {
       "slug": "muse-talk",
@@ -608,7 +608,7 @@
         "en": "Includes the skills/muse-talk skill and a template/ with server code (client, server, drizzle); review before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-talk.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-talk.md"
     },
     {
       "slug": "muse-spaces-ideas",
@@ -647,7 +647,7 @@
         "en": "Text-only ideas and prompts, no executable code."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-spaces-ideas.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-spaces-ideas.md"
     },
     {
       "slug": "space-expense-tracker",
@@ -676,8 +676,8 @@
           "build an expense tracker space from this blueprint"
         ]
       },
-      "source": "https://muse-hub-dir.pages.dev/items/space-expense-tracker.md",
-      "installSource": "https://muse-hub-dir.pages.dev/items/space-expense-tracker.md",
+      "source": "https://musehub-ai.pages.dev/items/space-expense-tracker.md",
+      "installSource": "https://musehub-ai.pages.dev/items/space-expense-tracker.md",
       "installPath": {
         "zh": "直接交给 Muse 按蓝图创建空间",
         "en": "Give it to Muse directly to build the Space from the blueprint"
@@ -686,7 +686,7 @@
         "zh": "纯 Markdown 蓝图，由 Muse Hub 直接托管。",
         "en": "Plain Markdown blueprint hosted directly on Muse Hub."
       },
-      "item": "https://muse-hub-dir.pages.dev/items/space-expense-tracker.md"
+      "item": "https://musehub-ai.pages.dev/items/space-expense-tracker.md"
     },
     {
       "slug": "jasonbitsmith-muse-skills",
@@ -724,7 +724,7 @@
         "en": "Text recipes. If a recipe asks you to install a third-party skill or grant access, review that separately."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/jasonbitsmith-muse-skills.md"
+      "item": "https://musehub-ai.pages.dev/items/jasonbitsmith-muse-skills.md"
     },
     {
       "slug": "muse-agent-operations-kit",
@@ -762,7 +762,7 @@
         "en": "scripts/ contains Python and shell check scripts; review each before adopting."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-agent-operations-kit.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-agent-operations-kit.md"
     },
     {
       "slug": "muse-tan",
@@ -801,7 +801,7 @@
         "en": "Includes Python connectors and uses X's unofficial syndication endpoint; review the code before installing."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/muse-tan.md"
+      "item": "https://musehub-ai.pages.dev/items/muse-tan.md"
     },
     {
       "slug": "jacobwell-muse-skills",
@@ -839,7 +839,7 @@
         "en": "Documentation archive, for reference only."
       },
       "hosted": false,
-      "item": "https://muse-hub-dir.pages.dev/items/jacobwell-muse-skills.md"
+      "item": "https://musehub-ai.pages.dev/items/jacobwell-muse-skills.md"
     },
     {
       "slug": "playbook-first-10-min",
@@ -870,8 +870,8 @@
           "Muse beginner setup"
         ]
       },
-      "source": "https://muse-hub-dir.pages.dev/items/playbook-first-10-min.md",
-      "installSource": "https://muse-hub-dir.pages.dev/items/playbook-first-10-min.md",
+      "source": "https://musehub-ai.pages.dev/items/playbook-first-10-min.md",
+      "installSource": "https://musehub-ai.pages.dev/items/playbook-first-10-min.md",
       "installPath": {
         "zh": "直接交给 Muse 按清单逐项执行",
         "en": "Give it to Muse directly and go through the checklist"
@@ -880,7 +880,7 @@
         "zh": "纯 Markdown 清单，由 Muse Hub 直接托管。",
         "en": "Plain Markdown checklist hosted directly on Muse Hub."
       },
-      "item": "https://muse-hub-dir.pages.dev/items/playbook-first-10-min.md"
+      "item": "https://musehub-ai.pages.dev/items/playbook-first-10-min.md"
     },
     {
       "slug": "playbook-space-ui-rules",
@@ -911,8 +911,8 @@
           "remove the AI look"
         ]
       },
-      "source": "https://muse-hub-dir.pages.dev/items/playbook-space-ui-rules.md",
-      "installSource": "https://muse-hub-dir.pages.dev/items/playbook-space-ui-rules.md",
+      "source": "https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md",
+      "installSource": "https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md",
       "installPath": {
         "zh": "直接交给 Muse，在创建或修改空间时遵守",
         "en": "Give it to Muse directly to follow when building or restyling a Space"
@@ -921,7 +921,7 @@
         "zh": "纯 Markdown 规则，由 Muse Hub 直接托管。",
         "en": "Plain Markdown rules hosted directly on Muse Hub."
       },
-      "item": "https://muse-hub-dir.pages.dev/items/playbook-space-ui-rules.md"
+      "item": "https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md"
     }
   ]
 }

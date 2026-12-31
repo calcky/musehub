@@ -34,4 +34,4 @@ Ships bin/extract_frames.py for frame extraction; review it before installing.
 
 Read the SKILL.md at installSource (plus any skill.yaml, references or scripts beside it); once reviewed, save it to ~/workspace/skills/<name>/SKILL.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-video-prompt-skill
+Catalog entry: https://musehub-ai.pages.dev/#muse-video-prompt-skill

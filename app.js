@@ -1,6 +1,6 @@
 (() => {
   "use strict";
-  const SITE = "https://muse-hub-dir.pages.dev";
+  const SITE = "https://musehub-ai.pages.dev";
   const CATS = ["skill", "plugin", "space", "playbook"];
 
   const I18N = {

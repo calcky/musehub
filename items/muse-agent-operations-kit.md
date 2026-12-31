@@ -34,4 +34,4 @@ scripts/ contains Python and shell check scripts; review each before adopting.
 
 Read the playbook, explain the key points to the user, and with their consent follow the steps or save it to ~/workspace/prompts/<slug>.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-agent-operations-kit
+Catalog entry: https://musehub-ai.pages.dev/#muse-agent-operations-kit

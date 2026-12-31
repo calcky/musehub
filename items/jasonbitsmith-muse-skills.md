@@ -34,4 +34,4 @@ Text recipes. If a recipe asks you to install a third-party skill or grant acces
 
 Read the playbook, explain the key points to the user, and with their consent follow the steps or save it to ~/workspace/prompts/<slug>.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#jasonbitsmith-muse-skills
+Catalog entry: https://musehub-ai.pages.dev/#jasonbitsmith-muse-skills

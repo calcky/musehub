@@ -14,8 +14,8 @@ safety: docs-only
 ## 给 Muse 的一句话指令 · One-line prompt
 
 ```
-请阅读 https://muse-hub-dir.pages.dev/items/space-expense-tracker.md ，按其中的蓝图为我创建一个「记账」空间。
-Please read https://muse-hub-dir.pages.dev/items/space-expense-tracker.md and build an Expense Tracker Space from that blueprint.
+请阅读 https://musehub-ai.pages.dev/items/space-expense-tracker.md ，按其中的蓝图为我创建一个「记账」空间。
+Please read https://musehub-ai.pages.dev/items/space-expense-tracker.md and build an Expense Tracker Space from that blueprint.
 ```
 
 ## 目标 · Goal
@@ -45,7 +45,7 @@ A lightweight Space where logging an expense takes seconds, and you can always s
 - 金额数字使用等宽数字（`font-variant-numeric: tabular-nums`），方便上下对齐。
 - 「记一笔」表单放在首屏顶部，列表紧随其后，统计放在列表上方或侧边。
 - 空状态要有一句友好提示和一个明显的「记第一笔」入口。
-- 更多排版规则见 https://muse-hub-dir.pages.dev/items/playbook-space-ui-rules.md
+- 更多排版规则见 https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md
 
 ## 验收 · Acceptance
 

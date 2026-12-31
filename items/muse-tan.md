@@ -34,4 +34,4 @@ Includes Python connectors and uses X's unofficial syndication endpoint; review 
 
 Read the playbook, explain the key points to the user, and with their consent follow the steps or save it to ~/workspace/prompts/<slug>.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-tan
+Catalog entry: https://musehub-ai.pages.dev/#muse-tan

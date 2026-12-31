@@ -34,4 +34,4 @@ The skill uses bundled search scripts and data files, so install the whole skill
 
 Read the SKILL.md at installSource (plus any skill.yaml, references or scripts beside it); once reviewed, save it to ~/workspace/skills/<name>/SKILL.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#ui-ux-pro-max
+Catalog entry: https://musehub-ai.pages.dev/#ui-ux-pro-max

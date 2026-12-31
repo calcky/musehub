@@ -34,4 +34,4 @@ Installs and runs a desktop program locally and works with your Muse account; re
 
 A plugin folder contains .muse-plugin/plugin.json and may include skills/, commands/ and hooks/. Run muse plugins validate <dir>, then muse plugins install <dir>; plugins with hooks need user approval. Desktop apps or browser extensions follow their own README.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse4ai
+Catalog entry: https://musehub-ai.pages.dev/#muse4ai

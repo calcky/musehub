@@ -41,7 +41,7 @@ safety: docs-only
 
 - [ ] 交给 Muse 一个真实的小任务，例如整理一段笔记或列一份清单。
 - [ ] 观察它是否遵守了审批规则和你设定的风格，不满意就当场调整。
-- [ ] 想继续探索时，浏览 Muse Hub：https://muse-hub-dir.pages.dev
+- [ ] 想继续探索时，浏览 Muse Hub：https://musehub-ai.pages.dev
 
 ## 安全提醒 · Safety
 

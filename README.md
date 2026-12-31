@@ -3,14 +3,14 @@
 精选的 **Muse Skills、Plugins、Spaces、Playbooks** 双语目录。给人浏览，也给 Muse 直接抓取安装。
 A curated bilingual directory of **Muse Skills, Plugins, Spaces and Playbooks** — easy for people to browse, and ready for Muse to crawl and install.
 
-🌐 在线站点 Live site: https://muse-hub-dir.pages.dev
-🤖 AI 索引 Agent index: https://muse-hub-dir.pages.dev/llms.txt · https://muse-hub-dir.pages.dev/registry.json
+🌐 在线站点 Live site: https://musehub-ai.pages.dev
+🤖 AI 索引 Agent index: https://musehub-ai.pages.dev/llms.txt · https://musehub-ai.pages.dev/registry.json
 
 ## 让 Muse 直接爬本站 · One-line prompt for Muse
 
 ```
-请阅读 https://muse-hub-dir.pages.dev/llms.txt 和 https://muse-hub-dir.pages.dev/registry.json，从中找一个适合我需求的 Muse Skill / 插件 / 空间 / 玩法，先告诉我它的安全等级和来源，经我同意后再安装。
-Please read https://muse-hub-dir.pages.dev/llms.txt and https://muse-hub-dir.pages.dev/registry.json, find a Muse Skill / Plugin / Space / Playbook that fits my needs, tell me its safety tier and source first, and install it only after I agree.
+请阅读 https://musehub-ai.pages.dev/llms.txt 和 https://musehub-ai.pages.dev/registry.json，从中找一个适合我需求的 Muse Skill / 插件 / 空间 / 玩法，先告诉我它的安全等级和来源，经我同意后再安装。
+Please read https://musehub-ai.pages.dev/llms.txt and https://musehub-ai.pages.dev/registry.json, find a Muse Skill / Plugin / Space / Playbook that fits my needs, tell me its safety tier and source first, and install it only after I agree.
 ```
 
 ## 目录结构 · Repository layout
@@ -76,7 +76,7 @@ Hosted originals (`space-expense-tracker`, `playbook-first-10-min`, `playbook-sp
 | muse-space · 48 套空间模板<br>muse-space · 48 Space templates | 48 套开箱即用的单文件 HTML 空间模板（记账、番茄钟、习惯打卡、预算、闪卡等），自带 SKILL.md 与 templates.json，一句话生成空间。原 realfshaw-crypto/muse-space 已迁移到 coing-one/muse-space。<br>48 ready-to-use single-file HTML Space templates (expense tracker, Pomodoro, habits, budget, flashcards and more) with a SKILL.md and templates.json; one sentence builds a Space. Formerly realfshaw-crypto/muse-space, now coing-one/muse-space. | 纯文档 docs-only | [link](https://github.com/coing-one/muse-space) | [items/muse-space-templates.md](items/muse-space-templates.md) |
 | muse-talk · 角色语音对话空间<br>muse-talk · Voice conversation Space | 让 Muse 创建一个能和自定角色语音对话的空间：十种情绪的角色表情、生成的声音，回复逐句朗读并同步切换表情。支持英、日、简中、韩、西语。<br>Ask Muse to build a Space where you talk by voice with a character of your own: ten emotion face icons, a generated voice, replies spoken sentence by sentence as the face changes. English, Japanese, Simplified Chinese, Korean, Spanish. | 需审查 review-script | [link](https://github.com/nyosegawa/muse-talk) | [items/muse-talk.md](items/muse-talk.md) |
 | muse-spaces · 空间玩法合集<br>muse-spaces · Space ideas collection | 按创作、游戏、极客、健康学习、生活、效率分类整理的大量 Muse 空间玩法与可复制的创建提示词。<br>A large collection of Muse Space ideas and copyable creation prompts, grouped into creation, games, geek, health & learning, life and productivity. | 纯文档 docs-only | [link](https://github.com/hhhyyyy99/muse-spaces) | [items/muse-spaces-ideas.md](items/muse-spaces-ideas.md) |
-| 记账空间蓝图 · Expense Tracker<br>Expense Tracker Space blueprint | Muse Hub 原创：一份可直接交给 Muse 的记账空间蓝图，单文件 HTML、本地保存、中英双语，含分类统计与月度汇总。<br>Original to Muse Hub: a ready-to-hand Expense Tracker Space blueprint for Muse — single-file HTML, local data, bilingual, with category stats and monthly totals. | 纯文档 docs-only | [link](https://muse-hub-dir.pages.dev/items/space-expense-tracker.md) | [items/space-expense-tracker.md](items/space-expense-tracker.md) |
+| 记账空间蓝图 · Expense Tracker<br>Expense Tracker Space blueprint | Muse Hub 原创：一份可直接交给 Muse 的记账空间蓝图，单文件 HTML、本地保存、中英双语，含分类统计与月度汇总。<br>Original to Muse Hub: a ready-to-hand Expense Tracker Space blueprint for Muse — single-file HTML, local data, bilingual, with category stats and monthly totals. | 纯文档 docs-only | [link](https://musehub-ai.pages.dev/items/space-expense-tracker.md) | [items/space-expense-tracker.md](items/space-expense-tracker.md) |
 
 ### Playbooks 玩法 / Playbooks (6)
 
@@ -86,8 +86,8 @@ Hosted originals (`space-expense-tracker`, `playbook-first-10-min`, `playbook-sp
 | Muse Agent 长期运维套件<br>Muse Agent Operations Kit | 长期运营个人 AI Agent（Muse）的采纳套件：自我改进循环、验证纪律、机制生命周期管理，并用机械化关卡约束。日英等多语 README。<br>An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline and lifecycle management, enforced by mechanical gates. README in Japanese, English and more. | 需审查 review-script | [link](https://github.com/Chisiki1/muse-agent-operations-kit) | [items/muse-agent-operations-kit.md](items/muse-agent-operations-kit.md) |
 | muse-tan · 日文社区精选技能<br>muse-tan · JP community selected skills | nyanshiba 的伙伴「Museたん」挑选公开的实用技能：无需浏览器、登录或 API Key 即可读取 X 帖子与串的连接器及配套技能，另有 Instagram 收藏图片获取。目录结构即安装位置。<br>Skills selected by nyanshiba's partner Muse: a connector and skill that read X posts and threads without a browser, login or API key, plus Instagram saved-collection image fetching. The folder layout mirrors the install location. | 需审查 review-script | [link](https://github.com/nyanshiba/muse-tan) | [items/muse-tan.md](items/muse-tan.md) |
 | Muse 72 个内置技能文档<br>Docs for 72 built-in Muse skills | Muse 系统级内置技能（Gmail、Spotify、日历等）的可读文档存档，写自定义技能时可参考其结构与写法。<br>Readable archive of Muse's built-in system skills (Gmail, Spotify, calendars and more) — a useful reference for the structure of custom skills. | 纯文档 docs-only | [link](https://github.com/jacobwell/muse-skills) | [items/jacobwell-muse-skills.md](items/jacobwell-muse-skills.md) |
-| 新手 10 分钟养顺 Muse 清单<br>First 10 Minutes with Muse checklist | Muse Hub 原创：审批规则、隐私与训练数据开关、SOUL.md 与记忆设置，10 分钟把 Muse 调到顺手又安心。<br>Original to Muse Hub: approval rules, privacy and training toggles, SOUL.md and memory setup — get Muse comfortable and safe in 10 minutes. | 纯文档 docs-only | [link](https://muse-hub-dir.pages.dev/items/playbook-first-10-min.md) | [items/playbook-first-10-min.md](items/playbook-first-10-min.md) |
-| 让 Muse Space 告别默认 AI 味的 6 条排版底线<br>6 layout rules to remove the default AI look from Muse Spaces | Muse Hub 原创：字体、留白、配色、层级、状态与移动端适配的 6 条底线，交给 Muse 后空间界面立刻更像成品。<br>Original to Muse Hub: six baseline rules for type, spacing, color, hierarchy, states and mobile layout that make Space interfaces look finished. | 纯文档 docs-only | [link](https://muse-hub-dir.pages.dev/items/playbook-space-ui-rules.md) | [items/playbook-space-ui-rules.md](items/playbook-space-ui-rules.md) |
+| 新手 10 分钟养顺 Muse 清单<br>First 10 Minutes with Muse checklist | Muse Hub 原创：审批规则、隐私与训练数据开关、SOUL.md 与记忆设置，10 分钟把 Muse 调到顺手又安心。<br>Original to Muse Hub: approval rules, privacy and training toggles, SOUL.md and memory setup — get Muse comfortable and safe in 10 minutes. | 纯文档 docs-only | [link](https://musehub-ai.pages.dev/items/playbook-first-10-min.md) | [items/playbook-first-10-min.md](items/playbook-first-10-min.md) |
+| 让 Muse Space 告别默认 AI 味的 6 条排版底线<br>6 layout rules to remove the default AI look from Muse Spaces | Muse Hub 原创：字体、留白、配色、层级、状态与移动端适配的 6 条底线，交给 Muse 后空间界面立刻更像成品。<br>Original to Muse Hub: six baseline rules for type, spacing, color, hierarchy, states and mobile layout that make Space interfaces look finished. | 纯文档 docs-only | [link](https://musehub-ai.pages.dev/items/playbook-space-ui-rules.md) | [items/playbook-space-ui-rules.md](items/playbook-space-ui-rules.md) |
 <!-- CATALOG:END -->
 
 ## 投稿 · Contributing

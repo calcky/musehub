@@ -34,4 +34,4 @@ Text-only ideas and prompts, no executable code.
 
 Read the template or blueprint (SKILL.md, templates.json or /items/<slug>.md), pick the template that fits the user, and build the Space.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#muse-spaces-ideas
+Catalog entry: https://musehub-ai.pages.dev/#muse-spaces-ideas

@@ -34,4 +34,4 @@ Mostly Markdown skills, indexed in skills.json. The sample link is frontend-desi
 
 Read the SKILL.md at installSource (plus any skill.yaml, references or scripts beside it); once reviewed, save it to ~/workspace/skills/<name>/SKILL.md.
 
-Catalog entry: https://muse-hub-dir.pages.dev/#mossen-muse-skills
+Catalog entry: https://musehub-ai.pages.dev/#mossen-muse-skills
